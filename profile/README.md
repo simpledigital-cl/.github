@@ -124,7 +124,7 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 <sub>Kits de implementación de punta a punta: migración, configuración, capacitación y soporte.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/189/image_256" width="64" height="64" alt="Diseño web y ecommerce"><br>
+<img src="https://www.simpledigital.cl/web/image/product.template/183/image_256" width="64" height="64" alt="Diseño web y ecommerce"><br>
 <b>Diseño web y ecommerce</b><br>
 <sub>Sitios y tiendas online a tu marca, conectados a Odoo, con pagos chilenos y stock al día.</sub>
 </td>
