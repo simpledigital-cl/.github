@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-<a href="https://www.simpledigital.cl/jarvis?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="https://www.simpledigital.cl/web/image/product.template/6926/image_256" width="160" height="160" alt="Jarvis"></a>
+<a href="https://www.simpledigital.cl/jarvis?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="iconos/p6926.png" width="160" height="160" alt="Jarvis"></a>
 </td>
 <td width="70%" valign="top">
 
@@ -43,7 +43,7 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 <table>
 <tr>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/878/image_256" width="64" height="64" alt="REMU · Nómina chilena"><br>
+<img src="iconos/p878.png" width="64" height="64" alt="REMU · Nómina chilena"><br>
 <b>REMU · Nómina chilena</b><br>
 <sub>Liquidaciones, AFP, salud y AFC, gratificación, vacaciones, archivo Previred y libro de remuneraciones electrónico (LRE), al día con la ley.</sub>
 </td>
@@ -53,7 +53,7 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 <sub>Contratos, cartas, informes y catálogos con los datos de Odoo, en un editor de documentos con PDF fiel a lo que ves.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/6906/image_256" width="64" height="64" alt="Simplefy Compras"><br>
+<img src="iconos/p6906.png" width="64" height="64" alt="Simplefy Compras"><br>
 <b>Simplefy Compras</b><br>
 <sub>Cada factura de proveedor del SII, conciliada sola con su orden de compra.</sub>
 </td>
@@ -65,17 +65,17 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 </tr>
 <tr>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/837/image_256" width="64" height="64" alt="Facturación electrónica"><br>
+<img src="iconos/p837.png" width="64" height="64" alt="Facturación electrónica"><br>
 <b>Facturación electrónica</b><br>
 <sub>Conexión Odoo ↔ SII: documentos timbrados, folios validados y certificación.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/6907/image_256" width="64" height="64" alt="Guía de despacho"><br>
+<img src="iconos/p6907.png" width="64" height="64" alt="Guía de despacho"><br>
 <b>Guía de despacho</b><br>
 <sub>Guía de despacho electrónica para transporte y carga del vehículo, según la Res. 154.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/884/image_256" width="64" height="64" alt="TrackKPI"><br>
+<img src="iconos/p884.png" width="64" height="64" alt="TrackKPI"><br>
 <b>TrackKPI</b><br>
 <sub>Tablero en Odoo con tus indicadores de facturación, ventas, descuentos y rentabilidad.</sub>
 </td>
@@ -92,17 +92,17 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 <table>
 <tr>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/846/image_256" width="64" height="64" alt="Webpay"><br>
+<img src="iconos/p846.png" width="64" height="64" alt="Webpay"><br>
 <b>Webpay</b><br>
 <sub>Cobra en línea con Transbank desde tu tienda, el portal de clientes o la factura.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/6910/image_256" width="64" height="64" alt="TUU para Odoo"><br>
+<img src="iconos/p6910.png" width="64" height="64" alt="TUU para Odoo"><br>
 <b>TUU para Odoo</b><br>
 <sub>Tarjetas, Redcompra, Apple Pay y Google Pay; ventas de tus máquinas TUU y depósitos conciliados.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/853/image_256" width="64" height="64" alt="Conector Shopify"><br>
+<img src="iconos/p853.png" width="64" height="64" alt="Conector Shopify"><br>
 <b>Conector Shopify</b><br>
 <sub>Pedidos, stock y precios sincronizados entre Shopify y Odoo.</sub>
 </td>
@@ -114,17 +114,17 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 </tr>
 <tr>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/885/image_256" width="64" height="64" alt="Print Bridge"><br>
+<img src="iconos/p885.png" width="64" height="64" alt="Print Bridge"><br>
 <b>Print Bridge</b><br>
 <sub>Impresoras térmicas conectadas a Odoo POS, sin drivers, con formato de boleta chilena.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/6908/image_256" width="64" height="64" alt="Implementación Odoo"><br>
+<img src="iconos/p6908.png" width="64" height="64" alt="Implementación Odoo"><br>
 <b>Implementación Odoo</b><br>
 <sub>Kits de implementación de punta a punta: migración, configuración, capacitación y soporte.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="https://www.simpledigital.cl/web/image/product.template/183/image_256" width="64" height="64" alt="Diseño web y ecommerce"><br>
+<img src="iconos/p183.png" width="64" height="64" alt="Diseño web y ecommerce"><br>
 <b>Diseño web y ecommerce</b><br>
 <sub>Sitios y tiendas online a tu marca, conectados a Odoo, con pagos chilenos y stock al día.</sub>
 </td>
