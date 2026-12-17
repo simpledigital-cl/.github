@@ -60,7 +60,7 @@ La IA que **aprende cómo funciona tu empresa**: responde con tus datos, **hace 
 </tr>
 <tr>
 <td align="center"><a href="https://www.simpledigital.cl/shop/remu-remu-nomina-chilena-878?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="https://img.shields.io/badge/Ver_y_comprar-14D8B7?style=for-the-badge" alt="Ver y comprar"></a></td>
-<td align="center"><a href="https://www.simpledigital.cl/shop/remu-remu-nomina-chilena-878?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="https://img.shields.io/badge/Incluido_con_REMU-14D8B7?style=for-the-badge" alt="Incluido con REMU"></a></td>
+<td align="center"><a href="https://www.simpledigital.cl/appointment/1?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="https://img.shields.io/badge/Consultar-14D8B7?style=for-the-badge" alt="Consultar"></a></td>
 <td align="center"><a href="https://www.simpledigital.cl/shop/simplefy-compras-6906?utm_source=github&utm_medium=perfil&utm_campaign=catalogo"><img src="https://img.shields.io/badge/Ver_y_comprar-14D8B7?style=for-the-badge" alt="Ver y comprar"></a></td>
 </tr>
 <tr>
